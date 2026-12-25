@@ -1,0 +1,54 @@
+{
+  "inspection_id": "SIM-TEST-0001",
+  "product_id": "P-SIM-TEST-0001",
+  "batch_id": "SIM-test",
+  "timestamp": "2026-01-01T00:00:00Z",
+  "schema_version": "1.0",
+  "pairing_type": "synthetic",
+  "pair_version": "controlled-v1",
+  "visual": {
+    "inspection_id": "SIM-TEST-0001",
+    "product_id": "P-SIM-TEST-0001",
+    "batch_id": "SIM-test",
+    "timestamp": "2026-01-01T00:00:00Z",
+    "result_id": "D03_00547",
+    "model_version": "vision_v0.5",
+    "source": "datasets/D03/images/test/D03_00547.jpg",
+    "score": 0.0010828520054820409,
+    "threshold": 0.1540262997569806,
+    "confidence": 0.9989171479945179,
+    "manual_review": false,
+    "reasons": [],
+    "status": "OK"
+  },
+  "audio": {
+    "inspection_id": "SIM-TEST-0001",
+    "product_id": "P-SIM-TEST-0001",
+    "batch_id": "SIM-test",
+    "timestamp": "2026-01-01T00:00:00Z",
+    "result_id": "D04_03174",
+    "model_version": "audio_v3.0",
+    "source": "D04/D04_03174.wav",
+    "score": 0.3001132309436798,
+    "threshold": 0.3971659541130066,
+    "confidence": null,
+    "manual_review": true,
+    "reasons": [
+      "disagreement"
+    ],
+    "status": "NORMAL"
+  },
+  "measurement": {
+    "inspection_id": "SIM-TEST-0001",
+    "product_id": "P-SIM-TEST-0001",
+    "batch_id": "SIM-test",
+    "timestamp": "2026-01-01T00:00:00Z",
+    "result_id": "DIM-SIM-TEST-0001",
+    "model_version": "fixture-v1",
+    "source": "fixed nominal fixture",
+    "measured_mm": 20.0,
+    "tolerance_min_mm": 19.9,
+    "tolerance_max_mm": 20.1
+  },
+  "evidence_id": null
+}
