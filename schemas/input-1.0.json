@@ -6,6 +6,7 @@
         "inspection_id": {
           "maxLength": 128,
           "minLength": 1,
+          "pattern": "^[A-Za-z0-9_-]+$",
           "title": "Inspection Id",
           "type": "string"
         },
@@ -113,6 +114,7 @@
         "inspection_id": {
           "maxLength": 128,
           "minLength": 1,
+          "pattern": "^[A-Za-z0-9_-]+$",
           "title": "Inspection Id",
           "type": "string"
         },
@@ -186,6 +188,7 @@
         "inspection_id": {
           "maxLength": 128,
           "minLength": 1,
+          "pattern": "^[A-Za-z0-9_-]+$",
           "title": "Inspection Id",
           "type": "string"
         },
@@ -293,6 +296,7 @@
     "inspection_id": {
       "maxLength": 128,
       "minLength": 1,
+      "pattern": "^[A-Za-z0-9_-]+$",
       "title": "Inspection Id",
       "type": "string"
     },

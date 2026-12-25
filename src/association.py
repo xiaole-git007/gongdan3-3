@@ -6,7 +6,7 @@ Unit=Annotated[float,Field(ge=0,le=1)]
 class Base(BaseModel):
     model_config=ConfigDict(extra='forbid',allow_inf_nan=False,str_strip_whitespace=True)
 class Identity(Base):
-    inspection_id:ID
+    inspection_id:ID=Field(pattern=r'^[A-Za-z0-9_-]+$')
     product_id:ID
     batch_id:ID
     timestamp:AwareDatetime
@@ -53,6 +53,7 @@ def associate(e,registry=None):
             if getattr(x,k)!=getattr(e,k):raise ValueError('MISMATCH_'+k)
     times=[x.timestamp for x in parts+[e]]
     if (max(times)-min(times)).total_seconds()>cfg['sync_seconds']:raise ValueError('TIME_SKEW')
+    if len({x.result_id for x in parts})!=len(parts):raise ValueError('DUPLICATE_RESULT_ID')
     if e.pairing_type=='real':
         if registry is None:registry=read(ROOT/'datasets/real_pairs/manifest.json')
         if not e.evidence_id or not e.visual or not e.audio or e.model_dump(mode='json') not in registry:
