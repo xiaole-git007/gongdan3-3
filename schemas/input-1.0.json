@@ -1,0 +1,394 @@
+{
+  "$defs": {
+    "Audio": {
+      "additionalProperties": false,
+      "properties": {
+        "inspection_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Inspection Id",
+          "type": "string"
+        },
+        "product_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Product Id",
+          "type": "string"
+        },
+        "batch_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Batch Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "result_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Result Id",
+          "type": "string"
+        },
+        "model_version": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Model Version",
+          "type": "string"
+        },
+        "source": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Source",
+          "type": "string"
+        },
+        "score": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Score",
+          "type": "number"
+        },
+        "threshold": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Threshold",
+          "type": "number"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Confidence"
+        },
+        "manual_review": {
+          "default": false,
+          "title": "Manual Review",
+          "type": "boolean"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "NORMAL",
+            "ABNORMAL"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "inspection_id",
+        "product_id",
+        "batch_id",
+        "timestamp",
+        "result_id",
+        "model_version",
+        "source",
+        "score",
+        "threshold",
+        "confidence",
+        "status"
+      ],
+      "title": "Audio",
+      "type": "object"
+    },
+    "Measure": {
+      "additionalProperties": false,
+      "properties": {
+        "inspection_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Inspection Id",
+          "type": "string"
+        },
+        "product_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Product Id",
+          "type": "string"
+        },
+        "batch_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Batch Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "result_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Result Id",
+          "type": "string"
+        },
+        "model_version": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Model Version",
+          "type": "string"
+        },
+        "source": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Source",
+          "type": "string"
+        },
+        "measured_mm": {
+          "minimum": 0.0,
+          "title": "Measured Mm",
+          "type": "number"
+        },
+        "tolerance_min_mm": {
+          "title": "Tolerance Min Mm",
+          "type": "number"
+        },
+        "tolerance_max_mm": {
+          "title": "Tolerance Max Mm",
+          "type": "number"
+        }
+      },
+      "required": [
+        "inspection_id",
+        "product_id",
+        "batch_id",
+        "timestamp",
+        "result_id",
+        "model_version",
+        "source",
+        "measured_mm",
+        "tolerance_min_mm",
+        "tolerance_max_mm"
+      ],
+      "title": "Measure",
+      "type": "object"
+    },
+    "Visual": {
+      "additionalProperties": false,
+      "properties": {
+        "inspection_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Inspection Id",
+          "type": "string"
+        },
+        "product_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Product Id",
+          "type": "string"
+        },
+        "batch_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Batch Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "result_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Result Id",
+          "type": "string"
+        },
+        "model_version": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Model Version",
+          "type": "string"
+        },
+        "source": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Source",
+          "type": "string"
+        },
+        "score": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Score",
+          "type": "number"
+        },
+        "threshold": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Threshold",
+          "type": "number"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Confidence"
+        },
+        "manual_review": {
+          "default": false,
+          "title": "Manual Review",
+          "type": "boolean"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "OK",
+            "NG"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "inspection_id",
+        "product_id",
+        "batch_id",
+        "timestamp",
+        "result_id",
+        "model_version",
+        "source",
+        "score",
+        "threshold",
+        "confidence",
+        "status"
+      ],
+      "title": "Visual",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "inspection_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Inspection Id",
+      "type": "string"
+    },
+    "product_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Product Id",
+      "type": "string"
+    },
+    "batch_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Batch Id",
+      "type": "string"
+    },
+    "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "pairing_type": {
+      "enum": [
+        "real",
+        "synthetic"
+      ],
+      "title": "Pairing Type",
+      "type": "string"
+    },
+    "pair_version": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Pair Version",
+      "type": "string"
+    },
+    "visual": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Visual"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "audio": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Audio"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "measurement": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Measure"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "evidence_id": {
+      "anyOf": [
+        {
+          "maxLength": 128,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Evidence Id"
+    }
+  },
+  "required": [
+    "inspection_id",
+    "product_id",
+    "batch_id",
+    "timestamp",
+    "schema_version",
+    "pairing_type",
+    "pair_version"
+  ],
+  "title": "Event",
+  "type": "object"
+}
