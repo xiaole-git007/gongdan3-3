@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "pair_version": "controlled-v1",
+  "rule_version": "rule-1.0",
+  "model_version": "concat-1.0",
+  "vision": "vision_v0.5",
+  "audio": "audio_v3.0",
+  "sync_seconds": 2,
+  "min_confidence": 0.6,
+  "visual_prior": 0.5,
+  "C": 0.1,
+  "seed": 33,
+  "dimension_mm": 20,
+  "tolerance_mm": 0.1
+}

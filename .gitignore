@@ -1,0 +1,9 @@
+.packages/
+local/
+*.log
+__pycache__/
+.pytest_cache/
+*.pyc
+*.wav
+*.jpg
+!docs/*.jpg
