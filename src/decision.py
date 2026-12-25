@@ -4,8 +4,12 @@ from .association import associate, cfg
 def weighted(v, a):
     if not v or not a:
         return None
-    x = cfg["visual_prior"] * (v.confidence or 0)
-    y = (1 - cfg["visual_prior"]) * (a.confidence or 0)
+    def weight(signal):
+        if signal.manual_review or signal.reasons or (signal.confidence or 0)<cfg["min_confidence"]:
+            return 0
+        return signal.confidence
+    x = cfg["visual_prior"] * weight(v)
+    y = (1 - cfg["visual_prior"]) * weight(a)
     if x + y == 0:
         return None
     return {

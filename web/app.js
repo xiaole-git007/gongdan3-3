@@ -343,7 +343,7 @@ async function start() {
         );
       })
       .join("") +
-    '</tbody></table><p class="note">分类分数在验证集按模拟联合标签最大化 F1。规则沿用上游阈值，只统计无需复核的 170 组，不能与全量直接比较。误报和漏报筛选对应特征拼接。</p></div><div class="card"><h3>可追溯资料</h3><p class="links">' +
+    '</tbody></table><p class="note">分类分数在验证集按模拟联合标签最大化 F1。规则沿用上游阈值，只统计无需复核的 128 组（含 11 组阳性），加权方案覆盖 712 组，不能与全量直接比较。误报和漏报筛选对应特征拼接。</p></div><div class="card"><h3>可追溯资料</h3><p class="links">' +
     Object.entries({
       pairs: "模拟配对清单",
       real: "真实清单（空）",

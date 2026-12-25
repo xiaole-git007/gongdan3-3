@@ -1,5 +1,5 @@
 {
-  "commit": "6e539869222bfa60fa567e7bc692cb9adc5cb00c",
+  "commit": "a3b1b18099832da0a6c12da4183f8444441d4c68",
   "weights": {
     "models/plain.pt": "86773cf0b0b18fbb0bef17e4cc6a747d7a87ac62a86725982a580b09c4a1ce56",
     "models/standard.pt": "77ace78089a8b30dad09131e408de297e5ca9656dd521e593aacf8031ff89eb5",
