@@ -1,0 +1,12 @@
+diff --git a/web/index.html b/web/index.html
+index cb9298f..946139c 100644
+--- a/web/index.html
++++ b/web/index.html
+@@ -12,6 +12,7 @@
+         ><button v-for="(n,i) in pages" :class="{on:i===p}" @click="go(i)">
+           <span>{{['◫','▤','◎','◩'][i]}}</span>{{n}}
+         </button>
++        <a href="http://127.0.0.1:8333/" target="_blank" rel="noopener" style="display:block;color:#75efda;padding:12px;text-decoration:none"><span>◈</span>多模态融合</a>
+         <footer>工单 02<br />VER. 1.0 / MVP</footer>
+       </aside>
+       <header>
