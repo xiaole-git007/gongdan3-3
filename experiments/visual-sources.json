@@ -1,0 +1,8 @@
+{
+  "commit": "9de91ceac6bce24e7ffcbdb3cdad4c690fff9c39",
+  "weights": {
+    "models/resnet50-11ad3fa6.pth": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+    "models/cast.npz": "b6c61f41b8a6f25dfce7fd2c821087edd56e273d120cd05b181d7296806d9431",
+    "configs/casting/threshold.json": "b80ed34f601077ae24f0d610a4f169b5b286780f03fec5300643072c4030f1a1"
+  }
+}
