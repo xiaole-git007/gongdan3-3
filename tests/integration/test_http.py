@@ -27,10 +27,12 @@ def test_reject(client):
     assert client.post('/api/v1/fuse',json=d).status_code==409
     assert client.get('/api/v1/events/M08').status_code==404
 def test_model(client):
+    client_threshold=read('experiments/report.json')['results']['concat']['test']['threshold']
     scores=recompute()
     assert len(scores)==len(initial)==715
     for k,x in initial.items():
         assert abs(x['feature_score']-scores[k])<1e-6
+        assert int(scores[k]>=client_threshold)==x['feature_prediction']
         assert all(x[a]==v for a,v in decide(Event(**x['raw'])).items())
     assert client.get('/api/v1/infer/SIM-TEST-0001').status_code==200
 def test_trace():

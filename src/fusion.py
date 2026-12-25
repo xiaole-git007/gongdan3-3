@@ -7,6 +7,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import precision_recall_curve,roc_auc_score,confusion_matrix,f1_score,precision_score,recall_score
 
 def encode(z,mask):
+    z=z.astype(np.float64)
     enc=make_pipeline(StandardScaler(),PCA(n_components=64,whiten=True,random_state=cfg['seed'],svd_solver='randomized'))
     enc.fit(z[mask])
     return enc,enc.transform(z)

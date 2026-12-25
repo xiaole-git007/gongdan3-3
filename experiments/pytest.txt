@@ -1,0 +1,37 @@
+============================= test session starts =============================
+platform win32 -- Python 3.9.25, pytest-8.3.5, pluggy-1.6.0 -- D:\jieshiqi\envs\yolo\python.exe
+cachedir: .pytest_cache
+rootdir: D:\OpenAlGPT\�����ϼ�\����03-3-�Ӿ�����Ƶ��ģ̬�ں������ж�\multimodal-fusion
+plugins: anyio-4.12.1, langsmith-0.4.37
+collecting ... collected 28 items
+
+tests/integration/test_http.py::test_roundtrip PASSED                    [  3%]
+tests/integration/test_http.py::test_reject PASSED                       [  7%]
+tests/integration/test_http.py::test_model PASSED                        [ 10%]
+tests/integration/test_http.py::test_trace PASSED                        [ 14%]
+tests/unit/test_rules.py::test_golden[M01] PASSED                        [ 17%]
+tests/unit/test_rules.py::test_golden[M02] PASSED                        [ 21%]
+tests/unit/test_rules.py::test_golden[M03] PASSED                        [ 25%]
+tests/unit/test_rules.py::test_golden[M04] PASSED                        [ 28%]
+tests/unit/test_rules.py::test_golden[M05] PASSED                        [ 32%]
+tests/unit/test_rules.py::test_golden[M06] PASSED                        [ 35%]
+tests/unit/test_rules.py::test_golden[M07] PASSED                        [ 39%]
+tests/unit/test_rules.py::test_golden[M08] PASSED                        [ 42%]
+tests/unit/test_rules.py::test_golden[M09] PASSED                        [ 46%]
+tests/unit/test_rules.py::test_golden[M10] PASSED                        [ 50%]
+tests/unit/test_rules.py::test_golden[M11] PASSED                        [ 53%]
+tests/unit/test_rules.py::test_golden[M12] PASSED                        [ 57%]
+tests/unit/test_rules.py::test_golden[M13] PASSED                        [ 60%]
+tests/unit/test_rules.py::test_golden[M14] PASSED                        [ 64%]
+tests/unit/test_rules.py::test_golden[M15] PASSED                        [ 67%]
+tests/unit/test_rules.py::test_golden[M16] PASSED                        [ 71%]
+tests/unit/test_rules.py::test_guard[batch_id-X] PASSED                  [ 75%]
+tests/unit/test_rules.py::test_guard[inspection_id-X] PASSED             [ 78%]
+tests/unit/test_rules.py::test_guard[timestamp-2026-01-01T00:00:03Z] PASSED [ 82%]
+tests/unit/test_rules.py::test_guard[result_id-M01V] PASSED              [ 85%]
+tests/unit/test_rules.py::test_guard[inspection_id-a/b] PASSED           [ 89%]
+tests/unit/test_rules.py::test_guard[score-0.8] PASSED                   [ 92%]
+tests/unit/test_rules.py::test_guard[confidence-2] PASSED                [ 96%]
+tests/unit/test_rules.py::test_forged PASSED                             [100%]
+
+============================= 28 passed in 1.62s ==============================
